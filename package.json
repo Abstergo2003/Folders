@@ -1,0 +1,19 @@
+{
+  "name": "folders",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  },
+  "dependencies": {
+    "@tauri-apps/cli-win32-x64-msvc": "^2.2.4",
+    "@tauri-apps/plugin-cli": "^2.0.0",
+    "@tauri-apps/plugin-dialog": "^2.0.1",
+    "@tauri-apps/plugin-fs": "^2.0.2",
+    "@tauri-apps/plugin-shell": "^2.2.0"
+  }
+}
